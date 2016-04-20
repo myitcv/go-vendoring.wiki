@@ -2,6 +2,7 @@
 
 |Branch|`branch-1`|
 |------|:--------:|
+|"symlink"-based|⛔|
 |Unix symlink-based|🆗|
 |Partial symlink from `_vendor` to self (no circular reference from `cmd`)|🆗|
 |Public packages|🆗|
