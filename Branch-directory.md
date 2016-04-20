@@ -3,12 +3,7 @@
 |Branch|`branch-1`|
 |------|:--------:|
 |Unix symlink-based|🆗|
-|Unix symlink-based|🆗|
-
-* [`branch-1`](https://github.com/myitcv/go-vendoring/tree/branch-1)
-  * 🆗 Partial symlink from `_vendor` to self (no circular reference from `cmd`)
-  * 🆗 Public packages
-  * 🆗 Internal packages
-  * 🆗 Public binaries
-  * 🆗 Binaries referencing internal packages
-  
+|Partial symlink from `_vendor` to self (no circular reference from `cmd`)|🆗|
+|Public packages|🆗|
+|Public binaries|🆗|
+|Binary-internal packages|🆗|
