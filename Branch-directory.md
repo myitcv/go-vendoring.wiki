@@ -12,7 +12,7 @@
 
 ### Branch-feature matrix
 
-|Feature|Branch|`branch-1`|
+|#|Feature|`branch-1`|
 |:----:|------|:--------:|
 |1|"Symlink"-based|⛔|
 |2|Unix symlink-based|🆗|
