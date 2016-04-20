@@ -1,0 +1,2 @@
+* [`master`](https://github.com/myitcv/go-vendoring/tree/master) - the original branch behind https://github.com/golang/go/issues/15201
+* [`branch-1`](https://github.com/myitcv/go-vendoring/tree/branch-1) - a complete example
