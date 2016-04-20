@@ -16,7 +16,7 @@
 |:----:|------|:--------:|
 |1|"Symlink"-based|⛔|
 |2|Unix symlink-based|🆗|
-|3|Full symlink from `_vendor` to self |🆗|
+|3|Full symlink from `_vendor` to self |:no_entry:|
 |4|Partial symlink from `_vendor` to self |🆗|
 |5|Public packages|🆗|
 |6|Public binaries|🆗|
