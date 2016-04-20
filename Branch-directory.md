@@ -13,11 +13,11 @@
 ### Branch-feature matrix
 
 |Feature|Branch|`branch-1`|
-|------|------|:--------:|
-|1.|"Symlink"-based|⛔|
-|2.|Unix symlink-based|🆗|
-|3.|Full symlink from `_vendor` to self |🆗|
-|4.|Partial symlink from `_vendor` to self |🆗|
-|5.|Public packages|🆗|
-|6.|Public binaries|🆗|
-|7.|Binary-internal packages|🆗|
+|:----:|------|:--------:|
+|1|"Symlink"-based|⛔|
+|2|Unix symlink-based|🆗|
+|3|Full symlink from `_vendor` to self |🆗|
+|4|Partial symlink from `_vendor` to self |🆗|
+|5|Public packages|🆗|
+|6|Public binaries|🆗|
+|7|Binary-internal packages|🆗|
