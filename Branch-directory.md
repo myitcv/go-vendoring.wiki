@@ -14,10 +14,10 @@
 
 |#|Feature|`branch-1`|
 |:----:|------|:--------:|
-|1|"Symlink"-based|⛔|
-|2|Unix symlink-based|🆗|
+|1|"Symlink"-based|:no_entry:|
+|2|Unix symlink-based|:ok:|
 |3|Full symlink from `_vendor` to self |:no_entry:|
-|4|Partial symlink from `_vendor` to self |🆗|
-|5|Public packages|🆗|
-|6|Public binaries|🆗|
-|7|Binary-internal packages|🆗|
+|4|Partial symlink from `_vendor` to self |:ok:|
+|5|Public packages|:ok:|
+|6|Public binaries|:ok:|
+|7|Binary-internal packages|:ok:|
