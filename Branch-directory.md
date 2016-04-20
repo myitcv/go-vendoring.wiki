@@ -1,7 +1,7 @@
 [`master`](https://github.com/myitcv/go-vendoring/tree/master) - the original branch behind https://github.com/golang/go/issues/15201
 
 |Branch|`branch-1`|
--------------------
+|------|----------|
 |Unix symlink-based|🆗|
 |Unix symlink-based|🆗|
 
